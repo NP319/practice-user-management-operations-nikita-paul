@@ -1,0 +1,1 @@
+In this activity, I practiced using SQL to insert, update, delete, and retrieve data from a database. I also learned how to sort and limit query results using ORDER BY, LIMIT, and OFFSET.
